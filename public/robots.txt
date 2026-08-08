@@ -1,0 +1,4 @@
+User-agent: *
+Allow: /
+
+Sitemap: https://Chhattisgarh Solar Business Welfare Association.org/sitemap.xml
