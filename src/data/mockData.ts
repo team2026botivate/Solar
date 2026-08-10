@@ -389,15 +389,15 @@ export const LEADERSHIP_DATA: LeadershipMember[] = [
   {
     id: 'lead-1',
     name: 'Shri Kawaljit Khurana',
-    title: 'Chairman',
-    bio: 'Executive Chairman driving association strategy, policy guidance, and solar industry growth across Chhattisgarh.',
+    title: 'Patron',
+    bio: 'Patron driving association strategy, policy guidance, and solar industry growth across Chhattisgarh.',
     image: ''
   },
   {
     id: 'lead-2',
     name: 'Shri Rajesh Agrawal',
-    title: 'Chairman',
-    bio: 'Executive Chairman facilitating industry partnerships and strategic development in the renewable energy sector.',
+    title: 'Patron',
+    bio: 'Patron facilitating industry partnerships and strategic development in the renewable energy sector.',
     image: ''
   },
   {
